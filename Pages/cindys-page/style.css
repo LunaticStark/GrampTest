@@ -39,17 +39,26 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 30px;
+    gap: 10px;
     list-style: none;
 }
 #nav-menu li a {
     color: #ddd7cc;
     text-decoration: none;
     font-weight: 600;
-    font-size: 1.2rem;
+    white-space: nowrap;
     letter-spacing: 2px;
     font-family: 'Garamond', 'Baskerville', 'Times New Roman', serif;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+#nav-menu li::after {
+    content: '|';
+    margin-left: 10px;
+    color: #ddd7cc;
+}
+#nav-menu li:last-child::after {
+    content: '';
+    margin-left: 0;
 }
 #nav-menu li a:hover {
     color: #fff;

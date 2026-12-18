@@ -39,7 +39,7 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 30px;
+    gap: 10px;
     list-style: none;
 }
 #nav-menu li a {
@@ -50,6 +50,20 @@ body {
     letter-spacing: 2px;
     font-family: 'Garamond', 'Baskerville', 'Times New Roman', serif;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+#nav-menu li::after {
+    content: '|';
+    margin-left: 10px;
+    color: #ddd7cc;
+}
+#nav-menu li:last-child::after {
+    content: '';
+    margin-left: 0;
+}
+#nav-menu li a:hover {
+    color: #fff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    text-decoration: underline;
 }
 #nav-menu li a:hover {
     color: #fff;
