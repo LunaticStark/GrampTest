@@ -485,10 +485,34 @@ body {
     transform: scale(1.08) translateY(-2px);
 }
 
-#family-pages-note {
+.password-note {
     font-size: 1.2dvw;
     font-weight: bold;
     color: #98958e;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    margin-top: 10px;
+    font-family: 'baskerville', 'Baskerville Old Face', 'Hoefler', 'Garamond', serif;
+}
+#photoGameLink {
+    display: flex;
+    justify-self: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ddd7cc;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    margin-top: 10px;
+    font-family: 'baskerville', 'Baskerville Old Face', 'Hoefler', 'Garamond', serif;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+#photoGameLink:hover {
+    transform: scale(1.08) translateY(-2px);
+}
+#photoGameDes {
+    font-size: 1.5dvw;
+    font-weight: bold;
+    color: #ddd7cc;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
     text-align: center;
     margin-top: 10px;
